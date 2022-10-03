@@ -1,1 +1,4 @@
-Welcome to the Pizza-Legends wiki!
+# Pizza Legends
+
+* [Gallery](Gallery.md) 
+* [Info](Info.md)
