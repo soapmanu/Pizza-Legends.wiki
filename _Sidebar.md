@@ -1,3 +1,3 @@
 * [Pizza Legends](Pizza-Legends.md)
-* [Gallery](Gallery.md)
+* [Gallery](https://github.com/soapmanu/Pizza-Legends/wiki/Gallery)
 * [Info](Info.md)
